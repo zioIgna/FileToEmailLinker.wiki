@@ -1,6 +1,7 @@
 ## Execute commands singularly (do not include multiple "BEGIN TRANSACTION" in the same command):
 
-```CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+```
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
     "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
     "ProductVersion" TEXT NOT NULL
 );
